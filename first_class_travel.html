@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury First-Class Travel Tips</title>
+    <!-- Подключение шрифтов -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Playfair Display', serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        h2, h3 {
+            color: #455757;
+        }
+        a {
+            color: #005b5b57;
+            text-decoration: underline;
+        }
+        .hero {
+            background: url('https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/da0b5e42934287.57e25db889896.jpg') center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.95);
+            text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.4);
+            padding: 20px;
+        }
+        .info-section {
+            margin: 40px auto;
+            padding: 2rem;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            max-width: 900px;
+        }
+        .info-section h3 {
+            margin-bottom: 20px;
+        }
+        .info-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .info-section li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .info-section li::before {
+            content: '✔️';
+            margin-right: 10px;
+            color: #005b5b;
+        }
+        .section-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .show-more-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            background-color: #393e3e;
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .show-more-btn:hover {
+            background-color: #004040;
+        }
+        .hidden {
+            display: none;
+        }
+        .tip-box {
+            background-color: #e0f7fa;
+            padding: 15px;
+            border-left: 5px solid #00796b;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .footer {
+            background-color: #343a40;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 40px;
+        }
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        @media (max-width: 768px) {
+            .hero {
+                height: 50vh;
+                padding: 10px;
+            }
+            .info-section {
+                margin: 20px;
+                padding: 1.5rem;
+            }
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #00796b;
+            color: white;
+            border-radius: 30px;
+            text-align: center;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #004d40;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h2><strong>Master the Art of First-Class Travel</strong></h2>
+        <p>Unlock the secrets to elevating your luxury travel experience.</p>
+    </header>
+
+    <section class="info-section">
+        <h3>1. Choose the Right Airline</h3>
+        <p>First-class experiences can vary significantly by airline. Here are some top-rated airlines known for their luxurious services:</p>
+        <ul>
+            <li><b>Singapore Airlines</b>: Private suites with sliding doors, fine dining, and double beds on select routes.</li>
+            <li><b>Emirates</b>: Onboard showers, personal minibars, and spacious suites for a truly luxurious experience.</li>
+            <li><b>Etihad Airways</b>: Offers "First Class Apartments" with separate beds and armchairs.</li>
+            <li><b>Cathay Pacific</b>: Known for personalized service, lie-flat seats, and top-tier dining options.</li>
+        </ul>
+        <img src="https://media.zenfs.com/en/robb_report_967/8beb8f204cb735a30b1580111c477e21" alt="First Class Suite" class="section-image">
+    </section>
+
+    <section class="info-section">
+        <h3>2. Optimize Seat Selection</h3>
+        <ul>
+            <li><b>Book Early:</b> Reserve your seat as soon as possible for popular routes.</li>
+            <li><b>Use SeatGuru:</b> Visit <a href="https://www.seatguru.com" target="_blank">SeatGuru</a> to find the best seats.</li>
+            <li><b>Bulkhead Seats:</b> More legroom and privacy are available at the bulkhead.</li>
+        </ul>
+        <div class="tip-box">💡 <b>Tip:</b> For maximum privacy, choose window seats in the middle section of the cabin.</div>
+    </section>
+
+    <section class="info-section">
+        <h3>3. Utilize Concierge Services</h3>
+        <ul>
+            <li><b>Airport Transfers:</b> Book chauffeured car services for seamless transport.</li>
+            <li><b>Special Meal Requests:</b> Request your favorite meals ahead of time.</li>
+            <li><b>Fast-Track Security:</b> Enjoy priority check-in and dedicated security lanes.</li>
+        </ul>
+        <img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/405305838.jpg?k=60595a464350c838af4ce52c278c5ba80a9d580dbbdad2e426ce15e5bdc8ffd3&o=" alt="Concierge Service" class="section-image">
+    </section>
+
+    <button class="show-more-btn" onclick="toggleContent()">Show More Tips</button>
+
+    <section id="extra-content" class="info-section hidden">
+        <h3>4. Exclusive Lounges</h3>
+        <p>Arriving early allows you to enjoy exclusive first-class lounges, offering amenities like gourmet dining, complimentary spa services, and private workspaces.</p>
+        <ul>
+            <li><b>Qatar Airways Lounge:</b> Known for its luxurious design, spacious seating, and premium dining options.</li>
+            <li><b>Etihad Lounge:</b> Features a luxurious Six Senses Spa to relax before your flight.</li>
+            <li><b>Lufthansa First Class Terminal:</b> Offers a dedicated terminal in Frankfurt with top-tier services and a chauffeur to your plane.</li>
+        </ul>
+
+        <h3>5. In-Flight Comfort</h3>
+        <p>Maximize your comfort during the flight with premium amenities:</p>
+        <ul>
+            <li><b>Luxury Sleepwear:</b> Many airlines offer designer pajamas and plush bedding for first-class passengers.</li>
+            <li><b>Skincare Essentials:</b> Moisturizers and hydrating mists help combat dry cabin air.</li>
+            <li><b>Noise-Canceling Headphones:</b> Enjoy peace and quiet with high-quality headphones provided onboard.</li>
+        </ul>
+        <div class="tip-box">💡 <b>Tip:</b> Request a mattress pad and extra pillows to enhance your in-flight sleep experience.</div>
+    </section>
+
+    <section id="back-to-home">
+        <a href="travel.html" class="btn">Back to Home</a>
+    </section>
+    
+    <footer class="footer">
+        <p>&copy; 2024 Luxury Travel Guide. Follow us on social media:</p>
+    </footer>
+
+    <script>
+        function toggleContent() {
+            const extraContent = document.getElementById("extra-content");
+            extraContent.classList.toggle("hidden");
+            const btn = document.querySelector(".show-more-btn");
+            btn.textContent = extraContent.classList.contains("hidden") ? "Show More Tips" : "Show Less Tips";
+        }
+    </script>
+</body>
+</html>
+

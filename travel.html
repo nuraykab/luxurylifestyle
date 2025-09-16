@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+</head>
+<body>  
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand text-white" href="#">Luxury Lifestyle</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link text-white" href="./homepage.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="./travel.html">Travel</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="./fashion.html">Fashion</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <section class="text-white text-center py-5" style="background-image: url('https://www.luxurialifestyle.com/wp-content/uploads/2024/11/KISTMET-SIDE-VIEW.jpg'); background-size: cover;">
+        <div class="container">
+            <h1 class="display-3">Experience the Ultimate Luxury Travel</h1>
+            <p class="lead">Explore the finest destinations around the world, designed for the elite traveler.</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Top Luxury Destinations</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/ab/23/af/ab23af21daa62ebafd6b227fc9bf8d66.jpg" class="card-img-top" alt="Bora Bora">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bora Bora, French Polynesia</h5>
+                            <p class="card-text">Exclusive overwater bungalows and crystal-clear lagoons.</p>
+                            <a href="borabora.html" class="btn btn-dark">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/41/af/a1/41afa1f6ae4a03ce2063f27ce97430fc.jpg" class="card-img-top" alt="Maldives">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Maldives</h5>
+                            <p class="card-text">An idyllic paradise offering seclusion and luxury.</p>
+                            <a href="maldives.html" class="btn btn-dark">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/e6/3b/80/e63b80baf1f9095f9c3149f443c890a6.jpg" class="card-img-top" alt="Santorini">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Santorini, Greece</h5>
+                            <p class="card-text">Stunning views, white-washed houses, and world-class beaches.</p>
+                            <a href="santorini.html" class="btn btn-dark">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Luxury Resorts That Define Elegance</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/1e/a8/32/1ea8327b3b587d6537459606cbe4caeb.jpg" class="card-img-top" alt="The Royal Palm">
+                        <div class="card-body">
+                            <h5 class="card-title">The Royal Palm</h5>
+                            <p class="card-text">Exclusive luxury and personalized service awaits you.</p>
+                            <button class="btn btn-dark" onclick="toggleExtraContent('royalPalm')">Discover More</button>
+                            <div id="royalPalm" class="mt-3 d-none">
+                                <h2>Enjoy excellent service at Royal Central Hotel and Resort The Palm</h2>
+                                <p>Royal Central The Palm Resort is located in Dubai. It offers a private beach area. The reception is open 24 hours a day. Guests can relax on the terrace. The on-site restaurant serves Mediterranean cuisine.</p>
+                                    
+                                <p>Rooms here will provide you with a flat-screen TV with satellite channels, a minibar, a kettle, a bathtub and a wardrobe. The private bathroom is equipped with free toiletries.</p>
+                                    
+                                <p>A continental or buffet breakfast is served each morning.</p>
+                                    
+                                <p>The hotel has a business center and a tour desk where you can purchase tickets and book excursions.</p>
+                                    
+                                <p>Royal Central The Palm Hotel is 20 km from Mall of the Emirates. Dubai International Airport is 42.5 km away.</p>
+                                    
+                                <p>Couples especially like the location — they rated the two of them living in the area at 8.7.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://avatars.mds.yandex.net/i?id=168b3adb22096a1ce46cc52309d1c36f_l-4903543-images-thumbs&n=13" class="card-img-top" alt="Banyan Tree">
+                        <div class="card-body">
+                            <h5 class="card-title">Banyan Tree</h5>
+                            <p class="card-text">Eco-friendly luxury with an emphasis on natural beauty.</p>
+                            <button class="btn btn-dark" onclick="toggleExtraContent('banyanTree')">Discover More</button>
+                            <div id="banyanTree" class="mt-3 d-none">
+                                <h2>Banyan Tree Phuket</h2>
+                                <p>Surrounded by greenery and a peaceful lagoon, Banyan Tree Phuket is a real oasis and an ideal place to relax in Phuket. We invite you to relax in a luxurious tropical resort with villas with a swimming pool, exceptional service and individual approach. Each of the 218 villas with traditional Thai architecture immerses you in Thailand's rich cultural heritage and pampers you with modern amenities.</p>
+                                <p>Thailand's largest resort with 218 villas with a swimming pool</p>                                       
+                                <p>6 restaurants and bars, including Saffron Signature Restaurant and Tin Tapas Floating Bar</p>
+                                <p>"At our resort, you will find all the necessary services and amenities for an unforgettable vacation. We look forward to meeting you at Banyan Tree Phuket Resort."</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/6f/f1/bd/6ff1bd2c63a4d52fa9a966f2735c4bfe.jpg" class="card-img-top" alt="The Ritz-Carlton">
+                        <div class="card-body">
+                            <h5 class="card-title">The Ritz-Carlton</h5>
+                            <p class="card-text">Unmatched elegance and world-class amenities.</p>
+                            <button class="btn btn-dark" onclick="toggleExtraContent('ritzCarlton')">Discover More</button>
+                            <div id="ritzCarlton" class="mt-3 d-none">
+                                <h2>Welcome to the Ritz-Carlton Dubai! </h2>
+
+                                <p>You will feel at home in Dubai thanks to the services this hotel offers.</p>
+                                
+                                <p>The proximity to one of Dubai's most popular attractions, such as the Dubai Water Canal (0.7 km) and the Flying Cup (0.8 km), makes the Dubai Ritz Hotel very attractive for tourists.</p>
+                                
+                                <p>Rooms at the Ritz-Carlton Dubai are equipped with flat-screen TV, air conditioning and a minibar. Guests can stay in touch all the time thanks to the free internet.
+                                
+                                <p>A heated swimming pool and breakfast are also at your disposal during your stay at the Ritz-Carlton Dubai. Looking for a place to park your car? Ritz Dubai offers parking
+                                
+                                provided When visiting Dubai, you may want to try lobsters at one of the nearby restaurants, such as Buddha-Bar, Observatory Bar & Grill or Amaseena.
+                                
+                                <p>Dubai is also known for its magnificent yacht harbors, including the Dubai Marina Yacht Club and Dubai Marina, which are located not very far from the Dubai Ritz Hotel.
+                                
+                                <p>If you stay at the Ritz-Carlton Dubai, then all the best that Dubai has will be at your fingertips, and you will have a wonderful trip experience.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="huge-heading py-5 bg-light">
+        <h1 class="text-center mb-4">LUXURY LIFESTYLE INTERNATIONAL REVIEWS</h1>
+        <div class="container">
+            <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>Duomo by Ciccio Sultano: Today's Tradition was Yesterday's Innovation</h3>
+                            <p>Sicily stands as a panoramic viewpoint over the world...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Sultano-Pasta-ricci-di-mare-sanapo-e-nocciola-4_PC-BeStudio.jpg" class="d-block mx-auto w-75" alt="Duomo by Ciccio Sultano">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>Discovering Candia Park Village, Crete: A Family Paradise</h3>
+                            <p>Set along the sun-drenched coast of Crete...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/kafeneioN-1.jpg" class="d-block mx-auto w-75" alt="Candia Park Village">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>Historic Splendour, Modern Sensibility: Discovering the Kimpton Fitzroy London</h3>
+                            <p>Occupying number 1-8 Russell Square, the Kimpton Fitzroy London is the epitome of a landmark hotel...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/09/Screenshot-2024-09-27-at-18.40.36.jpg" class="d-block mx-auto w-75" alt="Kimpton Fitzroy London">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>Kayumanis Ubud Bali - Cocooned in a Tropical Forest</h3>
+                            <p>During our Indonesian ventures, we stayed at Kayumanis Ubud Private Villa & Spa...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/07/Private-Pool1.jpg" class="d-block mx-auto w-75" alt="Kayumanis Ubud Bali">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>A Sublime Retreat at GDAS Bali</h3>
+                            <p>The second leg of our Luxury Lifestyle team Indonesia trip was another 5-star experience...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/06/Grand-Deluxe.jpg" class="d-block mx-auto w-75" alt="GDAS Bali">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <h2>Luxury Reviews</h2>
+                            <h3>Stanley & Livingstone Boutique Hotel</h3>
+                            <p>The first thing you’ll notice is the silence, then slowly...</p>
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/08/Stanley-Livingstone_Suite_3_Interior-Bedroom-View.jpg" class="d-block mx-auto w-75" alt="Stanley & Livingstone Boutique Hotel">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <section class="travel-tips py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Travel Tips for the Elite</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/02/9a/04/029a04563696d54291412fbb9815b22f.jpg" class="card-img-top" alt="Tips 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">First Class Travel</h5>
+                            <p class="card-text">How to make your first-class experience even better.</p>
+                            <a href="./first_class_travel.html" class="btn btn-dark">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/c7/b4/1d/c7b41d4beb56207f71954dbcb9e51781.jpg" class="card-img-top" alt="Tips 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Packing for Luxury Travel</h5>
+                            <p class="card-text">Essential packing tips to enhance your luxury travel experience.</p>
+                            <a href="./packing.html" class="btn btn-dark">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/75/f5/25/75f5256e74f9858c94b6fbea81326371.jpg" class="card-img-top" alt="Tips 3">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Private Jet Etiquette</h5>
+                            <p class="card-text">Master the art of flying in style.</p>
+                            <a href="./privatejet.html" class="btn btn-dark">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="latest-luxury-news py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Latest Global Luxury News</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-05-at-13.16.45.jpeg" class="card-img-top" alt="Luxury Villa in Sicily">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Lifestyle Magazine Reviews Zahir Country House in Sicily</h5>
+                            <p class="card-text">Sicily’s position in the central Mediterranean has made it a melting pot of various cultures, with influences from Phoenicians, Greeks, Romans, Byzantines, Arabs, Normans, and Spaniards. Each left lasting marks on Sicilian language, architecture, agriculture, and customs, shaping it into the diverse cultural landscape it is today.</p>
+                            <p class="card-text">Zahir Country House perfectly encompasses these cultural impressions, first and foremost in its carefully chosen name. “Zahir” in Arabic means “visible”, incapable of being unnoticed, which is exactly what the countryside farmhouse turned luxury retreat perfectly represents. A place that captivates every guest with its unique beauty, tranquillity and authenticity.</p>
+                            <a href="https://www.tablethotels.com/en/noto-hotels/zahir-country-house" class="btn btn-primary">Read more</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/KISTMET-AFT-STAIRCASES.jpg" class="card-img-top" alt="Luxury Yacht Charter">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Lifestyle Welcomes Cecil Yacht Charter and Sales</h5>
+                            <p class="card-text">Fewer Clients, Serviced Better.</p>
+                            <p class="card-text">Chris Cecil-Wright was previously a founder of one of the largest yacht brokerage firms. He says, “I left after 20 years because we were spending more time trying to make profit than looking after the best interests of our clients.”</p>
+                            <p class="card-text">Our team is not interested in being the biggest brokerage house in the business: we believe in fewer clients, serviced better.</p>
+                            <a href="https://luxurylifestyleawards.com/news/discover-the-perfect-voyage-perfect-yachts-named-europes-best-luxury-yacht-charter-services" class="btn btn-primary">Find out more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/KISTMET-SIDE-VIEW.jpg" class="card-img-top" alt="Luxury Yacht">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Lifestyle Welcomes Lürssen Yachts</h5>
+                            <p class="card-text">KISMET is a majestic and timeless 122-metre superyacht built for a longstanding Lürssen client. Designed by Nuvolari Lenard, KISMET features sleek and elegant exterior lines and a leaping jaguar bow figure, adding a touch of grandeur to her profile.</p>
+                            <a href="https://luxurylifestyleawards.com/news/discover-the-perfect-voyage-perfect-yachts-named-europes-best-luxury-yacht-charter-services" class="btn btn-primary">Find out more</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/Screenshot-2024-11-08-at-09.05.29.jpg" class="card-img-top" alt="Private Island Resort">
+                        <div class="card-body">
+                            <h5 class="card-title">The White Company: 25 Moments of Surprise</h5>
+                            <p class="card-text">The countdown is on! Our Advent Calendar is back and it’s better than ever.</p>
+                            <p class="card-text">Discover a curated selection of much-loved favourites and exciting new launches for 25 hits of happiness, nestled inside the sparkling drawers.</p>
+                            <a href="https://www.liverpoolecho.co.uk/whats-on/shopping/white-companys-2024-advent-calendar-29968350" class="btn btn-primary">Find out more</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/Screenshot-2024-11-08-at-09.25.08.jpg" class="card-img-top" alt="Supercar Travel">
+                            <div class="card-body">
+                                <h5 class="card-title">Supercar Travel Ultimate Deluxe (STUD)</h5>
+                                <p class="card-text">Imagine yourself sitting behind the wheel of your favourite supercar driving on the most beautiful roads you have ever experienced.</p>
+                                <p class="card-text">Breathtaking views, roaring engines, and unforgettable memories await you.</p>
+                                <a href="https://www.stud-europe.com/" class="btn btn-primary">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Screenshot-2024-10-22-at-19.50.36.jpg" class="card-img-top" alt="Varley Fashion Brand">
+                            <div class="card-body">
+                                <h5 class="card-title">Varley Contemporary Fashion Brand</h5>
+                                <p class="card-text">Varley celebrated the grand opening of its first U.S. flagship store at 402 West Broadway in SoHo, New York with an exclusive event.</p>
+                                <p class="card-text">The evening featured a live DJ set and custom in-store embroidery, offering a unique personalized experience.</p>
+                                <a href="https://www.varley.com/" class="btn btn-primary">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/IMG_9243.jpg" class="card-img-top" alt="Dylan Coastal Resort">
+                            <div class="card-body">
+                                <h5 class="card-title">Dylan Coastal Resort - UK Spa and Dining</h5>
+                                <p class="card-text">Discover the luxury self-catering properties, hot tubs, world-class spa, and dining facilities at Dylan Coastal Resort.</p>
+                                <p class="card-text">A perfect base for exploring the beauty of Wales, including Tenby and Pembrokeshire.</p>
+                                <a href="https://thetravelhack.com/uk/dylan-coastal-resort-review/" class="btn btn-primary">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/11/Screenshot-2024-10-31-at-19.48.28.jpg" class="card-img-top" alt="Careys Manor Hotel">
+                            <div class="card-body">
+                                <h5 class="card-title">Careys Manor Hotel</h5>
+                                <p class="card-text">Experience some of the best restaurants in the New Forest at Careys Manor Hotel.</p>
+                                <p class="card-text">With sustainability at its core, the hotel offers an environmentally conscious approach to luxury hospitality.</p>
+                                <a href="#" class="btn btn-primary">Coming soon</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Screenshot-2024-10-25-at-11.20.38.jpg" class="card-img-top" alt="Royal Opera House">
+                            <div class="card-body">
+                                <h5 class="card-title">The Royal Opera House</h5>
+                                <p class="card-text">The Royal Opera House brings its productions to audiences worldwide, broadcasting to 1,500 cinemas and engaging children across the UK with free training and resources.</p>
+                                <a href="#" class="btn btn-primary">Learn more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Screenshot-2024-10-25-at-11.02.16.jpg" class="card-img-top" alt="Aviation American Gin">
+                            <div class="card-body">
+                                <h5 class="card-title">Aviation American Gin</h5>
+                                <p class="card-text">Discover the new Expedition Strength edition, exclusively for travellers. A premium American gin tailored for the adventurous globetrotter.</p>
+                                <a href="https://www.esmmagazine.com/drinks/aviation-american-gin-opens-new-distillery-208378" class="btn btn-primary">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Screenshot-2024-10-28-at-15.52.11.jpg" class="card-img-top" alt="Perfume Direct">
+                            <div class="card-body">
+                                <h5 class="card-title">Perfume Direct</h5>
+                                <p class="card-text">Explore luxury fragrances from top brands at Perfume Direct, offering unbeatable prices and fast, reliable delivery.</p>
+                                <a href="https://www.luxurylifestylemag.co.uk/style-and-beauty/perfume-direct-the-go-to-destination-for-luxury-fragrances/" class="btn btn-primary">Shop now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.luxurialifestyle.com/wp-content/uploads/2024/10/Antonio.jpg" class="card-img-top" alt="Bobbi Beck Wallpaper">
+                            <div class="card-body">
+                                <h5 class="card-title">Bobbi Beck Luxury Wallpaper</h5>
+                                <p class="card-text">Sustainably-made luxury wallpaper crafted in Britain. Transform your walls with eco-friendly, stunning designs.</p>
+                                <a href="https://www.wallpaper.com/travel/spas/inness-spa-accord-new-york-usa" class="btn btn-primary">Discover more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>                
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Newsletter</h5>
+                    <form>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <button type="submit" class="btn btn-light">Subscribe</button>
+                    </form>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>+7 (772) 7887 8115</p>
+                    <p>info@luxurylifestyle.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h6><a href="./terms.html"> Terms of usage</p>
+                    <h6><a href="./privacy.html"> Privacy policy</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <p>&copy; 2024 Luxury Lifestyle International Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bora Bora - Luxury Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+            background-color: #f4f4f98e;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: #00796b;
+        }
+
+        a {
+            text-decoration: none;
+            color: #fff;
+        }
+        .hero-section {
+            background-image: url('https://miro.medium.com/v2/resize:fit:1400/format:webp/1*8EvoE2gc2zV4t1awaSmHFg.jpeg');
+            height: 450px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: white;
+        }
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .hero-content {
+            position: relative;
+            text-align: center;
+            z-index: 1;
+        }
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+        }
+        .section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.763);
+            border-radius: 15px;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .section li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .section li img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            margin-right: 15px;
+            object-fit: cover;
+        }
+        .card {
+            display: flex;
+            flex-direction: column;
+            background: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+        }
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-body h5 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        .card-body p {
+            line-height: 1.5;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #00796b;
+            color: white;
+            border-radius: 30px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+            text-align: center;
+        }
+        .btn:hover {
+            background-color: #004d40;
+        }
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .section {
+                padding: 15px;
+            }
+            .card img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to Bora Bora</h1>
+            <p>Your ultimate luxury travel destination</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Island of Dreams</h2>
+        <p>Bora Bora Island is a volcanic island in the Society Islands archipelago of French Polynesia in the southern Pacific Ocean. The formation of Bora Bora is one main island (10 km long) surrounded by many tiny islands. The surrounding islets include: Motu Tapu, Motu Ahuna, Tevairoa, Motu Tane, Motu Mute, Motu Tufari, Motu Pitiaau, Sofitel Motu, Motu Toopua and Toopuaiti. The permanent population of Bora Bora is around 9000.
+
+        <br>    Aside it’s beauty there are many reasons why I’d love to visit Bora Bora. From the Amazing lagoon and water excursions to the adventurous land activities.</p>
+
+        <h3>Popular Places:</h3>
+        <ul>
+            <li>
+                <img src="https://i.pinimg.com/736x/88/67/56/886756ed5b17310d96e4eeece05cf9c5.jpg" alt="Lagoon">
+                <div>
+                    <strong>Lagoon Bora Bora:</strong> This Lagoon resort is one of the most beautiful floating resorts in the whole world. It contains 44 above-water bungalows providing views of the beautiful ocean water, along with the large 2,385 ft tall Otemanu Mountain. People can enjoy a variety of water sports at the hotel. The resort is known for providing a variety of services to newlyweds on their honeymoon.
+                </div>
+            </li>
+            <li>
+                <img src="https://i.pinimg.com/736x/4a/02/db/4a02db68407217407d247bb069295275.jpg" alt="Mount Otemanu">
+                <div>
+                    <strong>Mount Otemanu:</strong> Mount Otemanu is a real pearl left over from an extinct volcano, which fascinates with its beauty and unique atmosphere.
+                    It has become a symbol of the island and offers views that words cannot convey. Surrounded by a crystal clear lagoon and exotic nature, the mountain creates the feeling of a real paradise. Locals and tourists recommend exploring it from all sides to enjoy the variety of landscapes. Helicopter tours offer breathtaking views, where the contrasts of greenery and azure water are simply amazing. Here everyone can feel like a part of a fairy tale, breathing in the sweet air and enjoying the splendor of nature.
+                </div>
+            </li>
+            <li>
+                <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*aAbAY2AHytduY-zqCEdL9w.jpeg" alt="Matira Beach">
+                <div>
+                    <strong>Matira Beach:</strong> Matira Beach is one of the only public access beaches in Bora Bora making it extremely popular with visitors. The water is said to be crystal clear and incredibly blue. Who wouldn’t want to spend a day in paradise sunbathing on Matria beach?
+                </div>
+            </li>
+        </ul>
+
+        <h3>Best Hotels:</h3>
+        <div class="card">
+            <img src="https://attaches.1001tur.ru/hotels/gallery/55277/5811666251596.jpg" alt="Four Seasons">
+            <div class="card-body">
+                <h5>Four Seasons Resort</h5>
+                <p>Overwater bungalows with panoramic views of the lagoon.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://media.cntraveler.com/photos/57c07344523900e805f2e328/16:9/w_2560%2Cc_limit/Exterior-IntercontinentalBoraBoraThalasso-CRHotel.jpg" alt="InterContinental">
+            <div class="card-body">
+                <h5>InterContinental Bora Bora</h5>
+                <p>Stunning overwater bungalows for a tranquil experience.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://static.tourvisor.ru/hotel_pics/verybig/68/le-meridien-bora-bora-914001.jpg" alt="Le Meridien">
+            <div class="card-body">
+                <h5>Le Meridien Bora Bora</h5>
+                <p>Enjoy breathtaking views with Polynesian luxury.</p>
+            </div>
+        </div>
+
+        <a href="./travel.html" class="btn">Back to Home</a>
+    </section>
+</body>
+</html>
